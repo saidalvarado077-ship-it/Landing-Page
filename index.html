@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>HydraPlus - Bebida Hidratante</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #f4f9ff;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(90deg, #00b4db, #0083b0);
+            padding: 20px 50px;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 24px;
+            font-weight: 700;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1598514982842-90e9d3d7e5e6?auto=format&fit=crop&w=1400&q=80') no-repeat center center/cover;
+            height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero-content {
+            background: rgba(0,0,0,0.5);
+            padding: 40px;
+            border-radius: 10px;
+        }
+
+        .hero h2 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background-color: #00c6ff;
+            padding: 15px 30px;
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #0072ff;
+        }
+
+        section {
+            padding: 80px 50px;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 36px;
+            margin-bottom: 50px;
+            color: #0083b0;
+        }
+
+        .benefits, .products, .testimonials {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            width: 300px;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .cta {
+            background: linear-gradient(90deg, #00b4db, #0083b0);
+            color: white;
+            padding: 60px 20px;
+        }
+
+        .cta h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .cta p {
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            background: #003f5c;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            .hero h2 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>HydraPlus</h1>
+    <nav>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#productos">Productos</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h2>Recarga tu Energía al Máximo</h2>
+        <p>La bebida hidratante diseñada para atletas, estudiantes y personas activas.</p>
+        <a href="#contacto" class="btn">Comprar Ahora</a>
+    </div>
+</section>
+
+<section id="beneficios">
+    <h2 class="section-title">Beneficios</h2>
+    <div class="benefits">
+        <div class="card">
+            <h3>⚡ Energía Instantánea</h3>
+            <p>Electrolitos que reponen minerales perdidos durante el ejercicio.</p>
+        </div>
+        <div class="card">
+            <h3>💧 Hidratación Superior</h3>
+            <p>Fórmula avanzada que hidrata más rápido que el agua común.</p>
+        </div>
+        <div class="card">
+            <h3>🍃 Ingredientes Naturales</h3>
+            <p>Sin colorantes artificiales y con sabores naturales.</p>
+        </div>
+    </div>
+</section>
+
+<section id="productos">
+    <h2 class="section-title">Nuestros Sabores</h2>
+    <div class="products">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1600271886742-f049cd5bba36?auto=format&fit=crop&w=600&q=80">
+            <h3>Limón Fresh</h3>
+            <p>Refrescante y revitalizante.</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=600&q=80">
+            <h3>Frutos Rojos</h3>
+            <p>Explosión de sabor natural.</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1598970434795-0c54fe7c0648?auto=format&fit=crop&w=600&q=80">
+            <h3>Naranja Power</h3>
+            <p>Clásico energizante.</p>
+        </div>
+    </div>
+</section>
+
+<section class="testimonials">
+    <h2 class="section-title">Lo Que Dicen Nuestros Clientes</h2>
+    <div class="card">
+        <p>"La mejor bebida para mis entrenamientos diarios."</p>
+        <strong>- Carlos M.</strong>
+    </div>
+    <div class="card">
+        <p>"Me mantiene hidratado durante todo el día."</p>
+        <strong>- Andrea L.</strong>
+    </div>
+</section>
+
+<section class="cta" id="contacto">
+    <h2>¡Haz tu Pedido Hoy!</h2>
+    <p>Llámanos o escríbenos ahora mismo:</p>
+    <p style="font-size:28px; font-weight:bold;">📞 0979760990</p>
+    <a href="tel:0979760990" class="btn">Llamar Ahora</a>
+</section>
+
+<footer>
+    <p>© 2026 HydraPlus - Bebida Hidratante Premium</p>
+    <p>Contacto: 0979760990</p>
+</footer>
+
+<script>
+    console.log("Landing page HydraPlus cargada correctamente.");
+</script>
+
+</body>
+</html>
